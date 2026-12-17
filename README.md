@@ -220,18 +220,6 @@ Windows 95 style Hearts, built the same way as solitaire-rs. A rewrite of qt-hea
 
 Install from the AUR: [`hearts-rs`](https://aur.archlinux.org/packages/hearts-rs)
 
-### [kpat-win95](https://github.com/adelmonte/kpat-win95)
-
-A KPatience fork with the Windows 95 raining cards win animation and user-controlled card size.
-
-- Cards launch, bounce and leave trails like Windows 95 Solitaire
-- Survives window resizes; one click dismisses it
-- Changes live on the `win95` branch
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="badges/kpat-win95-dark.svg"><img src="badges/kpat-win95-light.svg" height="20" alt="language, stars and forks"></picture>
-
-Install with the PKGBUILD in the repo
-
 ### [qt-hearts](https://github.com/adelmonte/qt-hearts)
 
 Classic Hearts built with Qt6.
