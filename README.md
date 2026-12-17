@@ -443,7 +443,7 @@ A music player for a local library, with album art in kitty.
 
 - Album artist / album / track browser, queue, playlists and gapless crossfade
 - Optional Spotify library import and Explore tab, streamed through YouTube with no accounts
-- Companions: [music-android](https://github.com/adelmonte/music-android) and [music-kodi](https://github.com/adelmonte/music-kodi)
+- Companion app: [music-android](https://github.com/adelmonte/music-android)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="badges/music-tui-dark.svg"><img src="badges/music-tui-light.svg" height="20" alt="language, stars and forks"></picture>
 
@@ -519,19 +519,6 @@ Chat with LLMs through any OpenAI-compatible API, and let them run commands afte
 <picture><source media="(prefers-color-scheme: dark)" srcset="badges/llm_cli-dark.svg"><img src="badges/llm_cli-light.svg" height="20" alt="language, stars and forks"></picture>
 
 Install from the repo
-
-### [music-kodi](https://github.com/adelmonte/music-kodi)
-
-The Kodi add-on companion to [music-tui](https://github.com/adelmonte/music-tui): stream any
-song, play your Spotify likes and playlists, and listen to radio and podcasts in Kodi.
-
-- Charts, recommendations, song radios and search
-- About 50,000 radio stations and podcast subscriptions
-- Context menus on every song: like, add to playlist, song radio, go to artist or album
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="badges/music-kodi-dark.svg"><img src="badges/music-kodi-light.svg" height="20" alt="language, stars and forks"></picture>
-
-Install the zip from the [Releases](https://github.com/adelmonte/music-kodi/releases) page through Kodi's Install from zip file
 
 ## Older
 
