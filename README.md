@@ -75,6 +75,8 @@ Install with the PKGBUILD in the repo
 
 A minimal, keyboard-driven image viewer: an egui port of qView. No GTK, no Qt.
 
+<img src="screenshots/image-view.png" width="720" alt="image-view">
+
 - qView's behavior, settings and shortcuts
 - Color management with lcms2
 - Wayland
