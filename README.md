@@ -61,6 +61,8 @@ Install from [F-Droid](https://f-droid.org/packages/dev.victorialauncher/) or th
 
 A document viewer for PDF, DjVu, DVI, TIFF, images and comic books, in pure Rust.
 
+<img src="screenshots/document-viewer.png" width="720" alt="document-viewer">
+
 - No GTK, Qt, glib, cairo or poppler
 - PDFs rendered with hayro, DjVu with djvu-rs
 - egui interface
@@ -172,6 +174,8 @@ Install with the PKGBUILD in the repo
 ### [simplecal](https://github.com/adelmonte/simplecal)
 
 A small popup calendar for Wayland bars, replacing gsimplecal without GTK.
+
+<img src="screenshots/simplecal.png" width="290" alt="simplecal">
 
 - Month grid with month and year pickers, wheel and keyboard navigation
 - Running it again closes it, so one bar button toggles it
