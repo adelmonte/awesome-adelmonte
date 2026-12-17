@@ -210,7 +210,7 @@ Install with the PKGBUILD in the repo
 
 ### [hearts-rs](https://github.com/adelmonte/hearts-rs)
 
-Windows 95 style Hearts, built the same way as solitaire-rs. A rewrite of qt-hearts.
+Windows 95 style Hearts as one static native Wayland binary, with no shared libraries. A rewrite of qt-hearts.
 
 - Three computer players at Easy, Medium or Hard, ported from qt-hearts
 - Passing, shooting the moon and the usual rules
