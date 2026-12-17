@@ -185,6 +185,18 @@ Install with the PKGBUILD in the repo
 
 A text expander for Wayland and a lighter replacement for espanso. It reads espanso config files.
 
+```yaml
+# ~/.config/text_expander/match/base.yml
+matches:
+  - trigger: ":date"
+    replace: "{{date}}"
+    vars:
+      - name: date
+        type: date
+        params:
+          format: "%Y-%m-%d"
+```
+
 - Simple triggers, variables and shell commands
 - Works with keyd and kmonad setups
 - No root needed, only the input group
