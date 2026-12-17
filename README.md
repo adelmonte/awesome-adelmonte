@@ -439,6 +439,8 @@ libraries. It speaks the KDE Connect protocol, so it pairs with the
 [lanlink Android app](https://github.com/adelmonte/lanlink-android), the stock KDE Connect
 app and other machines running lanlink.
 
+<img src="screenshots/lanlink.png" width="720" alt="lanlink">
+
 - Files, links and text both ways, and the clipboard on request
 - Browse the phone's storage over sshfs; the phone controls desktop media players
 - Remote mouse and keyboard in either direction, on any Wayland compositor
