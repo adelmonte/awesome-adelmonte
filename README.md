@@ -224,6 +224,8 @@ Install with the PKGBUILD in the repo
 
 Windows 95 style Hearts as one static native Wayland binary, with no shared libraries. A rewrite of qt-hearts.
 
+<img src="screenshots/hearts-rs.png" width="720" alt="hearts-rs">
+
 - Three computer players at Easy, Medium or Hard, ported from qt-hearts
 - Passing, shooting the moon and the usual rules
 - About 3.4 MB, no X11 or XWayland
@@ -249,6 +251,8 @@ Install from the AUR: [`qt-hearts`](https://aur.archlinux.org/packages/qt-hearts
 ### [solitaire-rs](https://github.com/adelmonte/solitaire-rs)
 
 Windows 95 style Klondike solitaire as one static native Wayland binary, with no shared libraries.
+
+<img src="screenshots/solitaire-rs.png" width="720" alt="solitaire-rs">
 
 - KPatience's rules and deal numbers
 - Works with KDE card decks
