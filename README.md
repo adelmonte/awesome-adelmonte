@@ -100,17 +100,17 @@ Install from the AUR: [`langis-gui`](https://aur.archlinux.org/packages/langis-g
 
 ### [emoji-picker-rs](https://github.com/adelmonte/emoji-picker-rs)
 
-A Wayland emoji picker built on [gui-toolkit](https://github.com/adelmonte/gui-toolkit), no GTK. A rewrite of [emoji.py](https://github.com/adelmonte/emoji.py) that opens noticeably faster.
+A Wayland emoji picker built on [gui-toolkit](https://github.com/adelmonte/gui-toolkit), no GTK.
 
 <img src="screenshots/emoji-picker-rs.png" width="720" alt="emoji-picker-rs">
 
 - Search by typing, click to insert
 - Types the emoji with wtype, or copies it with wl-copy
-- First frame in about 120 ms from a keybind
+- First frame in about 50 ms from a keybind
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="badges/emoji-picker-rs-dark.svg"><img src="badges/emoji-picker-rs-light.svg" height="20" alt="language, stars and forks"></picture>
 
-Install from the repo
+Install with the PKGBUILD in the repo
 
 ### [launcher](https://github.com/adelmonte/launcher)
 
@@ -124,7 +124,7 @@ An application launcher for Waybar, replacing Xfce's Whisker Menu.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="badges/launcher-dark.svg"><img src="badges/launcher-light.svg" height="20" alt="language, stars and forks"></picture>
 
-Install from the repo
+Install with the PKGBUILD in the repo
 
 ### [niri_window_buttons](https://github.com/adelmonte/niri_window_buttons)
 
@@ -311,7 +311,7 @@ package left behind after you uninstall it.
 
 Install from the AUR: [`hdas`](https://aur.archlinux.org/packages/hdas)
 
-### [init](https://github.com/adelmonte/init)
+### [init-sv](https://github.com/adelmonte/init-sv)
 
 A small init system for Linux: `init` (process 1), `supervisor` (runs your services) and
 `svctrl` (controls them). Does what dinit doesn't: cgroups, sd_notify and socket activation.
@@ -327,7 +327,7 @@ web: exited with code 1
 - sd_notify readiness and a watchdog for hung daemons, with no wrappers or sleep loops
 - Starts daemons on the first connection to their socket; survives a crash of its service manager
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="badges/init-dark.svg"><img src="badges/init-light.svg" height="20" alt="language, stars and forks"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="badges/init-sv-dark.svg"><img src="badges/init-sv-light.svg" height="20" alt="language, stars and forks"></picture>
 
 Install with the PKGBUILD in the repo
 
@@ -461,6 +461,20 @@ A music player for a local library, with album art in kitty.
 
 Install from the AUR: [`music-tui`](https://aur.archlinux.org/packages/music-tui)
 
+### [nattop](https://github.com/adelmonte/nattop)
+
+A process and system monitor in the spirit of htop, with network, disk, GPU and system tabs.
+
+<img src="screenshots/nattop.png" width="720" alt="nattop">
+
+- CPU, memory, network, disk and GPU graphs above every tab, in real pixels in kitty and Ghostty
+- Readable columns and states, a signal menu that says what each signal will do, and no F-keys
+- GPU use per process on Intel `xe` and `i915` and AMD `amdgpu`
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="badges/nattop-dark.svg"><img src="badges/nattop-light.svg" height="20" alt="language, stars and forks"></picture>
+
+Install with the PKGBUILD in the repo
+
 ### [network-tui](https://github.com/adelmonte/network-tui)
 
 A NetworkManager client. It covers what nmtui does, with a keyboard and mouse interface.
@@ -533,9 +547,4 @@ Install the zip from the [Releases](https://github.com/adelmonte/music-kodi/rele
 
 ## Older
 
-Earlier versions, kept for reference:
-
-- [emoji.py](https://github.com/adelmonte/emoji.py): a Python emoji picker. Replaced by emoji-picker-rs.
-- [g-view](https://github.com/adelmonte/g-view): a Rust + GTK3 port of qView. Replaced by image-view.
-- [Weather-Widget](https://github.com/adelmonte/Weather-Widget): a three-day forecast for the Xfce panel.
 - [x11_shake_to_magnify_cursor](https://github.com/adelmonte/x11_shake_to_magnify_cursor): shake the mouse to make the cursor big, for X11.
