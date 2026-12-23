@@ -71,6 +71,20 @@ A document viewer for PDF, DjVu, DVI, TIFF, images and comic books, in pure Rust
 
 Install with the PKGBUILD in the repo
 
+### [flash-cards](https://github.com/adelmonte/flash-cards)
+
+A flashcard app that studies your existing Anki collection. Built with egui.
+
+<img src="screenshots/flash-cards.png" width="720" alt="flash-cards">
+
+- FSRS scheduling, with new cards paced to fit a daily time budget
+- Typed answers, card audio, and recording yourself to compare
+- Drills for German articles and plurals
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="badges/flash-cards-dark.svg"><img src="badges/flash-cards-light.svg" height="20" alt="language, stars and forks"></picture>
+
+Install from the repo
+
 ### [image-view](https://github.com/adelmonte/image-view)
 
 A minimal, keyboard-driven image viewer: an egui port of qView. No GTK, no Qt.
